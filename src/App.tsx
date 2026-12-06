@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import korokLogo from './assets/korok-logo.png'
+import { TopworksPanel } from './components/TopworksPanel'
 import torqueData from './data/torque-data.json'
 import {
   DOCUMENT_SF,
@@ -393,6 +394,8 @@ export default function App() {
 
         <Table10Reference sealId={sealId} />
       </footer>
+
+      <TopworksPanel nps={nps} />
     </div>
   )
 }

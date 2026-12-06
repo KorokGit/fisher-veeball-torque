@@ -1,0 +1,246 @@
+{
+  "source": "Fisher Vee-Ball bulletin D101363X012 Tables 11 & 18; Style F mounting yoke per Fisher 2052 Figure 5 / Table 7",
+  "units": "in",
+  "notes": [
+    "Standard drive is a Fisher splined shaft into the Style F actuator yoke. Spline tooth count is not published \u2014 size by nominal shaft \u00d8 S.",
+    "Style F mounting is rectangular (not a circular ISO flange). Reference A (\u00bd\u2013\u215d\" shafts): bolt span T and hole \u00d8 W. Reference B (\u00be\" and up): bolt span T \u00d7 U and hole \u00d8 W.",
+    "Valve-side Table 11 also lists T (CL to mounting), U (alignment boss / pilot depth when present), and W (mounting flange thickness). Both interpretations share the same letter set across Fisher figures.",
+    "Optional square-shaft C / D / E from Table 18 shown when published."
+  ],
+  "byNps": {
+    "1": {
+      "shaftIn": "1/2",
+      "shaftInNum": 0.5,
+      "T": 4.62,
+      "U": null,
+      "W": 0.56,
+      "drive": "spline",
+      "square": {
+        "C": 0.4,
+        "D": 2.91,
+        "E": 0.59,
+        "S": "1/2"
+      },
+      "styleFRef": "A",
+      "rectLengthT": 4.62,
+      "rectWidthU": null,
+      "boltHoleW": 0.56,
+      "flangeThkW": 0.56
+    },
+    "1.5": {
+      "shaftIn": "5/8",
+      "shaftInNum": 0.625,
+      "T": 4.62,
+      "U": null,
+      "W": 0.56,
+      "drive": "spline",
+      "shaftNote": "5/8 and 5/8 \u00d7 1/2",
+      "square": {
+        "C": 0.4,
+        "D": 2.99,
+        "E": 0.59,
+        "S": "5/8"
+      },
+      "styleFRef": "A",
+      "rectLengthT": 4.62,
+      "rectWidthU": null,
+      "boltHoleW": 0.56,
+      "flangeThkW": 0.56
+    },
+    "2": {
+      "shaftIn": "5/8",
+      "shaftInNum": 0.625,
+      "T": 4.62,
+      "U": null,
+      "W": 0.56,
+      "drive": "spline",
+      "shaftNote": "5/8 and 5/8 \u00d7 1/2",
+      "square": {
+        "C": 0.4,
+        "D": 2.99,
+        "E": 0.59,
+        "S": "5/8"
+      },
+      "styleFRef": "A",
+      "rectLengthT": 4.62,
+      "rectWidthU": null,
+      "boltHoleW": 0.56,
+      "flangeThkW": 0.56
+    },
+    "3": {
+      "shaftIn": "3/4",
+      "shaftInNum": 0.75,
+      "T": 6.0,
+      "U": 1.25,
+      "W": 0.56,
+      "drive": "spline",
+      "square": {
+        "C": 0.6,
+        "D": 4.06,
+        "E": 0.75,
+        "S": "3/4"
+      },
+      "styleFRef": "B",
+      "rectLengthT": 6.0,
+      "rectWidthU": 1.25,
+      "boltHoleW": 0.56,
+      "flangeThkW": 0.56
+    },
+    "4": {
+      "shaftIn": "3/4",
+      "shaftInNum": 0.75,
+      "T": 6.0,
+      "U": 1.25,
+      "W": 0.56,
+      "drive": "spline",
+      "square": {
+        "C": 0.6,
+        "D": 4.06,
+        "E": 0.75,
+        "S": "3/4"
+      },
+      "styleFRef": "B",
+      "rectLengthT": 6.0,
+      "rectWidthU": 1.25,
+      "boltHoleW": 0.56,
+      "flangeThkW": 0.56
+    },
+    "6": {
+      "shaftIn": "1",
+      "shaftInNum": 1.0,
+      "T": 6.0,
+      "U": 1.25,
+      "W": 0.56,
+      "drive": "spline",
+      "square": {
+        "C": 0.8,
+        "D": 4.25,
+        "E": 0.94,
+        "S": "1"
+      },
+      "styleFRef": "B",
+      "rectLengthT": 6.0,
+      "rectWidthU": 1.25,
+      "boltHoleW": 0.56,
+      "flangeThkW": 0.56
+    },
+    "8": {
+      "shaftIn": "1-1/4",
+      "shaftInNum": 1.25,
+      "T": 9.25,
+      "U": 1.81,
+      "W": 0.69,
+      "drive": "spline",
+      "square": {
+        "C": 0.9,
+        "D": 4.29,
+        "E": 1.18,
+        "S": "1"
+      },
+      "styleFRef": "B",
+      "rectLengthT": 9.25,
+      "rectWidthU": 1.81,
+      "boltHoleW": 0.69,
+      "flangeThkW": 0.69
+    },
+    "10": {
+      "shaftIn": "1-1/4",
+      "shaftInNum": 1.25,
+      "T": 9.25,
+      "U": 1.81,
+      "W": 0.69,
+      "drive": "spline",
+      "square": {
+        "C": 0.9,
+        "D": 4.29,
+        "E": 1.18,
+        "S": "1-1/4"
+      },
+      "styleFRef": "B",
+      "rectLengthT": 9.25,
+      "rectWidthU": 1.81,
+      "boltHoleW": 0.69,
+      "flangeThkW": 0.69
+    },
+    "12": {
+      "shaftIn": "1-1/2",
+      "shaftInNum": 1.5,
+      "T": 9.25,
+      "U": 1.81,
+      "W": 0.69,
+      "drive": "spline",
+      "square": {
+        "C": 1.1,
+        "D": 4.49,
+        "E": 1.38,
+        "S": "1-1/2"
+      },
+      "styleFRef": "B",
+      "rectLengthT": 9.25,
+      "rectWidthU": 1.81,
+      "boltHoleW": 0.69,
+      "flangeThkW": 0.69
+    },
+    "14": {
+      "shaftIn": "1-3/4",
+      "shaftInNum": 1.75,
+      "T": 10.75,
+      "U": 2.0,
+      "W": 0.75,
+      "drive": "spline",
+      "square": {
+        "C": 1.4,
+        "D": 6.25,
+        "E": 1.77,
+        "S": "1-3/4"
+      },
+      "styleFRef": "B",
+      "rectLengthT": 10.75,
+      "rectWidthU": 2.0,
+      "boltHoleW": 0.75,
+      "flangeThkW": 0.75
+    },
+    "16": {
+      "shaftIn": "2-1/8",
+      "shaftInNum": 2.125,
+      "T": 10.75,
+      "U": 2.0,
+      "W": 0.75,
+      "drive": "spline",
+      "square": null,
+      "styleFRef": "B",
+      "rectLengthT": 10.75,
+      "rectWidthU": 2.0,
+      "boltHoleW": 0.75,
+      "flangeThkW": 0.75
+    },
+    "20": {
+      "shaftIn": "2-1/2",
+      "shaftInNum": 2.5,
+      "T": 13.25,
+      "U": 3.0,
+      "W": 0.88,
+      "drive": "spline",
+      "square": null,
+      "styleFRef": "B",
+      "rectLengthT": 13.25,
+      "rectWidthU": 3.0,
+      "boltHoleW": 0.88,
+      "flangeThkW": 0.88
+    },
+    "24": {
+      "shaftIn": "2-1/2",
+      "shaftInNum": 2.5,
+      "T": 21.0,
+      "U": 5.0,
+      "W": 1.25,
+      "drive": "spline",
+      "square": null,
+      "styleFRef": "B",
+      "rectLengthT": 21.0,
+      "rectWidthU": 5.0,
+      "boltHoleW": 1.25,
+      "flangeThkW": 1.25
+    }
+  }
+}
