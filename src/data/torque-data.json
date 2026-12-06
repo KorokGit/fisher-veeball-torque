@@ -1,0 +1,259 @@
+{
+  "sourceHandbook": "Emerson Fisher Control Valve Handbook, 5th Edition, §5.12–5.13.1",
+  "sourceBulletin": "Fisher Vee-Ball V150/V200/V300 Product Bulletin D101363X012 (August 2025), Table 10",
+  "units": "lbf·in",
+  "formulas": {
+    "breakout": "TB = A × ΔPshutoff + B",
+    "dynamic": "TD = C × ΔPeff"
+  },
+  "documentSf": 1.33,
+  "sizes": [2, 3, 4, 6, 8, 10, 12, 14, 16, 18, 20],
+  "rotations": [60, 70],
+  "sealOptions": [
+    {
+      "id": "tcm",
+      "label": "TCM Plus / Ultra (composition)",
+      "bearing": "PEEK/PTFE"
+    },
+    {
+      "id": "hd",
+      "label": "HD metal seal",
+      "bearing": "PEEK/PTFE"
+    },
+    {
+      "id": "flowring",
+      "label": "Flow ring",
+      "bearing": "PEEK/PTFE"
+    }
+  ],
+  "coefficients": [
+    {
+      "nps": 2,
+      "shaftIn": "1/2",
+      "A": 0.15,
+      "B": 80,
+      "C60": 0.11,
+      "C70": 0.6,
+      "maxTdInlb": 515
+    },
+    {
+      "nps": 3,
+      "shaftIn": "3/4",
+      "A": 0.1,
+      "B": 280,
+      "C60": 0.15,
+      "C70": 3.8,
+      "maxTdInlb": 2120
+    },
+    {
+      "nps": 4,
+      "shaftIn": "3/4",
+      "A": 0.1,
+      "B": 380,
+      "C60": 1.1,
+      "C70": 18.0,
+      "maxTdInlb": 2120
+    },
+    {
+      "nps": 6,
+      "shaftIn": "1",
+      "A": 1.8,
+      "B": 500,
+      "C60": 1.1,
+      "C70": 36.0,
+      "maxTdInlb": 4140
+    },
+    {
+      "nps": 8,
+      "shaftIn": "1-1/4",
+      "A": 1.8,
+      "B": 750,
+      "C60": 3.8,
+      "C70": 60.0,
+      "maxTdInlb": 9820
+    },
+    {
+      "nps": 10,
+      "shaftIn": "1-1/4",
+      "A": 1.8,
+      "B": 1250,
+      "C60": 3.8,
+      "C70": 125,
+      "maxTdInlb": 9820
+    },
+    {
+      "nps": 12,
+      "shaftIn": "1-1/2",
+      "A": 4.0,
+      "B": 3000,
+      "C60": 11.0,
+      "C70": 143,
+      "maxTdInlb": 12000
+    },
+    {
+      "nps": 14,
+      "shaftIn": "1-3/4",
+      "A": 42,
+      "B": 2400,
+      "C60": 75,
+      "C70": 413,
+      "maxTdInlb": 23525
+    },
+    {
+      "nps": 16,
+      "shaftIn": "2",
+      "A": 60,
+      "B": 2800,
+      "C60": 105,
+      "C70": 578,
+      "maxTdInlb": 23525
+    },
+    {
+      "nps": 18,
+      "shaftIn": "2-1/8",
+      "A": 60,
+      "B": 2800,
+      "C60": 105,
+      "C70": 578,
+      "maxTdInlb": 55762
+    },
+    {
+      "nps": 20,
+      "shaftIn": "2-1/2",
+      "A": 97,
+      "B": 5200,
+      "C60": 190,
+      "C70": 1044,
+      "maxTdInlb": 55762
+    }
+  ],
+  "maxShutoffDp": {
+    "tcm": {
+      "note": "PEEK/PTFE bearings + TCM Plus/Ultra, ambient band −50 to 100 °F (psi)",
+      "byTempF": [
+        {
+          "maxTempF": 100,
+          "byNps": {
+            "2": 750,
+            "3": 750,
+            "4": 750,
+            "6": 750,
+            "8": 750,
+            "10": 583,
+            "12": 545,
+            "14": 450,
+            "16": 345,
+            "18": 345,
+            "20": 450
+          }
+        },
+        {
+          "maxTempF": 200,
+          "byNps": {
+            "2": 550,
+            "3": 550,
+            "4": 550,
+            "6": 550,
+            "8": 550,
+            "10": 550,
+            "12": 545,
+            "14": 450,
+            "16": 345,
+            "18": 345,
+            "20": 450
+          }
+        },
+        {
+          "maxTempF": 300,
+          "byNps": {
+            "2": 350,
+            "3": 350,
+            "4": 350,
+            "6": 350,
+            "8": 350,
+            "10": 350,
+            "12": 350,
+            "14": 350,
+            "16": 345,
+            "18": 345,
+            "20": 350
+          }
+        },
+        {
+          "maxTempF": 400,
+          "byNps": {
+            "2": 150,
+            "3": 150,
+            "4": 150,
+            "6": 150,
+            "8": 150,
+            "10": 150,
+            "12": 150,
+            "14": 150,
+            "16": 150,
+            "18": 150,
+            "20": 150
+          }
+        },
+        {
+          "maxTempF": 450,
+          "byNps": {
+            "2": 50,
+            "3": 50,
+            "4": 50,
+            "6": 50,
+            "8": 50,
+            "10": 50,
+            "12": 50,
+            "14": 50,
+            "16": 50,
+            "18": 50,
+            "20": 50
+          }
+        }
+      ]
+    },
+    "hd": {
+      "note": "PEEK/PTFE bearings + HD metal seal, −50 to 500 °F band (psi)",
+      "byTempF": [
+        {
+          "maxTempF": 500,
+          "byNps": {
+            "2": 750,
+            "3": 750,
+            "4": 750,
+            "6": 750,
+            "8": 750,
+            "10": 593,
+            "12": 553,
+            "14": 450,
+            "16": 384,
+            "18": 384,
+            "20": 450
+          }
+        }
+      ]
+    },
+    "flowring": {
+      "note": "PEEK/PTFE bearings + flow ring at 500 °F rating row (psi)",
+      "byTempF": [
+        {
+          "maxTempF": 500,
+          "byNps": {
+            "2": 1500,
+            "3": 1500,
+            "4": 1500,
+            "6": 1090,
+            "8": 1070,
+            "10": 587,
+            "12": 547,
+            "14": 587,
+            "16": 508,
+            "18": 508,
+            "20": 708
+          }
+        }
+      ]
+    }
+  }
+}
