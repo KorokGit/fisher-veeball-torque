@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import korokLogo from './assets/korok-logo.png'
+import torqueData from './data/torque-data.json'
 import {
   DOCUMENT_SF,
   SEAL_OPTIONS,
@@ -389,7 +390,83 @@ export default function App() {
             before release.
           </li>
         </ul>
+
+        <Table10Reference sealId={sealId} />
       </footer>
+    </div>
+  )
+}
+
+function Table10Reference({ sealId }: { sealId: SealId }) {
+  const sealMeta = SEAL_OPTIONS.find((s) => s.id === sealId)
+  const sealTable = torqueData.maxShutoffDp[sealId]
+  const bands = sealTable?.byTempF ?? []
+  const npsCols = SIZES
+
+  const tempLabel = (maxTempF: number, index: number) => {
+    if (sealId === 'tcm') {
+      const lows = [-50, 100, 200, 300, 400]
+      const low = lows[index] ?? ''
+      return `${low} to ${maxTempF} °F`
+    }
+    if (sealId === 'hd') return `−50 to ${maxTempF} °F`
+    return `Up to ${maxTempF} °F (flow ring row)`
+  }
+
+  return (
+    <div className="mt-6 border-t border-[var(--line)] pt-5">
+      <p className="font-semibold text-[var(--ink)]">
+        Table 10 reference — max allowable shutoff ΔP (psi)
+      </p>
+      <p className="mt-1 text-sm text-[var(--muted)]">
+        D101363X012, PEEK/PTFE bearings
+        {sealMeta ? ` · ${sealMeta.label}` : ''}. Values shown for the seal
+        selected above. Do not exceed body / flange class ratings.
+      </p>
+      {sealTable?.note ? (
+        <p className="mt-1 text-xs text-[var(--muted)]">{sealTable.note}</p>
+      ) : null}
+
+      <div className="mt-3 overflow-x-auto rounded-lg border border-[var(--line)]">
+        <table className="min-w-full border-collapse text-left text-xs sm:text-sm">
+          <thead className="bg-[var(--panel)]">
+            <tr>
+              <th className="border-b border-[var(--line)] px-2 py-2 font-semibold text-[var(--ink)] whitespace-nowrap">
+                Temp range
+              </th>
+              {npsCols.map((n) => (
+                <th
+                  key={n}
+                  className="border-b border-[var(--line)] px-2 py-2 font-semibold text-[var(--ink)] mono whitespace-nowrap"
+                >
+                  {n}&quot;
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {bands.map((band, i) => (
+              <tr key={band.maxTempF} className="odd:bg-white even:bg-[#fafbfc]">
+                <td className="border-b border-[var(--line)] px-2 py-2 text-[var(--ink)] whitespace-nowrap">
+                  {tempLabel(band.maxTempF, i)}
+                </td>
+                {npsCols.map((n) => {
+                  const key = String(n) as keyof typeof band.byNps
+                  const val = band.byNps[key]
+                  return (
+                    <td
+                      key={n}
+                      className="mono border-b border-[var(--line)] px-2 py-2 text-[var(--ink)]"
+                    >
+                      {typeof val === 'number' ? fmtInt(val) : '—'}
+                    </td>
+                  )
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   )
 }
