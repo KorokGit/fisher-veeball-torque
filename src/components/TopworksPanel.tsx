@@ -13,6 +13,8 @@ type NpsRow = {
   rectWidthU?: number | null
   boltHoleW?: number
   flangeThkW?: number
+  keyCount?: number
+  keyedOptionKeyCount?: number | null
   square?: { C: number; D: number; E: number; S: string } | null
 }
 
@@ -226,6 +228,13 @@ export function TopworksPanel({ nps }: { nps: number }) {
     items.push(
       { label: 'Drive', value: 'Fisher spline (Style F yoke)' },
       {
+        label: 'Number of keys',
+        value:
+          resolved.keyCount === 0
+            ? '0 (splined shaft)'
+            : String(resolved.keyCount ?? 0),
+      },
+      {
         label: 'Shaft Ø S',
         value: resolved.shaftNote
           ? `${resolved.shaftIn} in (${resolved.shaftNote})`
@@ -237,6 +246,12 @@ export function TopworksPanel({ nps }: { nps: number }) {
         value: fmtIn(resolved.rectLengthT ?? resolved.T),
       },
     )
+    if (resolved.keyedOptionKeyCount != null) {
+      items.push({
+        label: 'Keyed-shaft option · # of keys',
+        value: String(resolved.keyedOptionKeyCount),
+      })
+    }
     if (refStyle === 'B') {
       items.push({
         label: 'Rectangular bolt span U',
